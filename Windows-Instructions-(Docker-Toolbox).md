@@ -17,7 +17,7 @@ The default Virtual Box VM does not provide enough resources to give a good expe
    * Create vm with new settings
 
     ```
-    docker-machine create -d virtualbox --virtualbox-cpu-count=4 --virtualbox-memory=8192 --virtualbox-disk-size=50000 default
+    docker-machine create -d virtualbox --virtualbox-cpu-count=2 --virtualbox-memory=4096 --virtualbox-disk-size=50000 default
     ````
 
 * Restart docker
