@@ -14,7 +14,7 @@ You can start the default terminal by hitting '*Command–Space bar*' and then t
 ### Create and run a samba container
    * This container is what will allow you to see the files in the volume.
    ```
-   docker create -t -p 137-139:137-139 -p 445:445 --name samba -v myvolume:/workdir crops/samba
+   docker create -t -p 445:445 --name samba -v myvolume:/workdir crops/samba
    ```
 
    * Start the samba container
