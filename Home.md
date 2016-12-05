@@ -1,6 +1,9 @@
 ## Introduction
-This wiki explains how to use docker containers created to run Yocto Project tools in a Windows or Mac environment.
+This wiki explains how to use docker containers created to run Yocto Project tools in a Windows or Mac environment. 
 
+First you need to install and setup [docker](https://www.docker.com).
+
+* [Linux instructions](https://docs.docker.com/engine/installation/linux)
 * [[Mac Instructions|Mac Instructions]]
 * [[Windows Instructions (Docker Toolbox)|Windows Instructions (Docker Toolbox)]]
 
