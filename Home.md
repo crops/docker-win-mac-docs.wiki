@@ -3,7 +3,7 @@ This wiki explains how to use docker containers created to run Yocto Project too
 
 First you need to install and setup [docker](https://www.docker.com).
 
-* [Linux instructions](https://docs.docker.com/engine/installation/linux)
+* [Linux instructions](https://docs.docker.com/engine/installation/linux) (follow the [Post Install](https://docs.docker.com/engine/installation/linux/linux-postinstall) instructions so you can run docker without admin privileges) 
 * [[Mac Instructions|Mac Instructions]]
 * [[Windows Instructions (Docker Toolbox)|Windows Instructions (Docker Toolbox)]]
 
