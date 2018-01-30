@@ -1,6 +1,6 @@
 ## Configure Containers
 ### Install docker toolbox
-Follow instructions <https://www.docker.com/products/docker-toolbox>
+Follow instructions <https://docs.docker.com/toolbox/toolbox_install_windows/>
 ### Change default vm settings
 The default Virtual Box VM does not provide enough resources to give a good experience when building Yocto images. We recommend you create a new VM with at least 2 CPUs and 4GB of memory.
 * Run **Docker Quickstart Terminal** and then run the following commands in that terminal.
